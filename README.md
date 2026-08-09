@@ -64,3 +64,4 @@ src/
 - Registration form currently just shows a success state client-side; wire the
   `handleSubmit` in `JoinCTA.jsx` to your backend or a form service (e.g.
   Formspree, Google Forms) to actually collect submissions.
+"# aeronex-drone-club" 
